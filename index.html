@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hamidreza Sadeghi</title>
+<meta name="description" content="Hamidreza Sadeghi is a PhD candidate in computer engineering at Amirkabir University of Technology and Machine Learning Engineer at System Group. Research on number representations in neural networks, language, and unsupervised learning.">
+<meta name="author" content="Hamidreza Sadeghi">
+<link rel="canonical" href="https://hrsadeghi.github.io/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/estedad-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<meta name="theme-color" content="#07080c">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Hamidreza Sadeghi">
+<meta property="og:description" content="PhD candidate at Amirkabir University of Technology and Machine Learning Engineer at System Group. Research on number representations that neural networks can calculate with.">
+<meta property="og:url" content="https://hrsadeghi.github.io/">
+<meta property="og:image" content="https://hrsadeghi.github.io/assets/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Hamidreza Sadeghi",
+    "alternateName": "Hamid Reza Sadeghi",
+    "url": "https://hrsadeghi.github.io/",
+    "image": "https://hrsadeghi.github.io/assets/img/portrait.jpg",
+    "jobTitle": "Machine Learning Engineer",
+    "worksFor": {"@type": "Organization", "name": "System Group"},
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Amirkabir University of Technology", "sameAs": "https://ror.org/04gzbav43"},
+    "email": ["mailto:sadeghihamid@aut.ac.ir", "mailto:sadeghi.hamidreza1400@gmail.com"],
+    "knowsAbout": ["Deep learning", "Natural language processing", "Number embeddings", "Unsupervised learning"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=fk3oguIAAAAJ",
+      "https://orcid.org/0000-0003-4646-257X",
+      "https://github.com/HRSadeghi",
+      "https://www.linkedin.com/in/hamidrezasadeghi"
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top">Hamidreza Sadeghi</a>
+  <button type="button" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div class="menu" id="menu"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#software">Software</a><a href="#contact">Contact</a><a href="cv.html">CV</a></div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="stick">
+    <canvas id="form" aria-hidden="true"></canvas>
+    <div class="say">
+      <h1><span><i>Hamidreza</i></span> <span><i>Sadeghi</i></span></h1>
+      <div class="intro">
+        <p>I study how neural networks can represent numbers so that arithmetic still works.</p>
+        <p class="role">Machine learning engineer, System Group<br>PhD candidate, Amirkabir University of Technology</p>
+      </div>
+    </div>
+    <div class="turn">
+      <p>Language models write fluently about numbers they cannot reliably add.</p>
+      <p>I look for representations that keep the arithmetic intact.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="dark" id="about">
+  <div class="wrap about">
+    <figure class="photo"><img src="assets/img/portrait.jpg" width="460" height="460" alt="Portrait of Hamidreza Sadeghi"></figure>
+    <div>
+      <h2 class="sr">About</h2>
+      <p class="lede">With Dr. Saeedeh Momtazi and Prof. Reza Safabakhsh I build number embeddings that come with their own learned addition, multiplication and comparison.</p>
+      <p>The work grows out of a longer interest in what sequence models learn without labels, from user intent in dialogue to bank transactions to how people predict the next word.</p>
+      <p>Alongside the PhD I am a machine learning engineer at System Group in Tehran. Before that I held the same role at the messaging platform Soroush Plus. Much of my open-source work is for Persian.</p>
+      <p class="ids"><a rel="me" href="https://scholar.google.com/citations?user=fk3oguIAAAAJ">Google Scholar</a><a rel="me" href="https://github.com/HRSadeghi">GitHub</a><a rel="me" href="https://www.linkedin.com/in/hamidrezasadeghi">LinkedIn</a><a rel="me" href="https://orcid.org/0000-0003-4646-257X">ORCID</a><a href="assets/Hamidreza-Sadeghi-CV.pdf">CV (PDF)</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="research">
+  <div class="wrap">
+    <h2>Neural Isomorphic Fields</h2>
+    <div class="stage">
+      <div>
+        <p class="lede">Multiply two numbers, or multiply their vectors and decode. Both routes should end at the same number.</p>
+        <p>NIF is a Transformer autoencoder trained together with its operators. At zero training loss the embedding provably keeps the structure of arithmetic. Real training stops short of zero, so the paper also bounds the error.</p>
+        <button class="btn" type="button" id="next">Try other numbers</button>
+      </div>
+        <div class="sq" id="sq" role="img" aria-label="Diagram: multiplying two numbers directly, or encoding both, multiplying the vectors and decoding, gives the same result">
+          <div class="n"><span id="qa">3141.59</span><span id="qb">271.8</span></div><div class="lnk h"><span>exact ×</span></div><div class="n r" id="qr">853884.162</div>
+          <div class="lnk d l"><span>encode</span></div><div></div><div class="lnk d up"><span>decode</span></div>
+          <div class="v" data-v="7"></div><div class="lnk h"><span>learned ×</span></div><div class="v r" data-v="3"></div>
+        </div>
+    </div>
+    <div class="evidence">
+      <figure>
+        <figcaption><b>Inside a language model</b>Exact match (%) of Qwen3.5-0.8B with the learned operators switched off, then on. They help wherever long numbers must be computed. On GSM-Ranges they make no significant difference.</figcaption>
+        <div id="gain" class="gain"></div>
+      </figure>
+      <figure>
+        <figcaption><b>The laws of arithmetic after training</b>Exact match (%) on held-out numbers of up to 25 digits, mean of three seeds. The multiplicative inverse is the weak point.</figcaption>
+        <table>
+          <thead><tr><th scope="col">Test</th><th scope="col">Addition</th><th scope="col">Multiplication</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Closure</th><td>100.00</td><td>99.98</td></tr>
+            <tr><th scope="row">Identity</th><td>100.00</td><td>100.00</td></tr>
+            <tr><th scope="row">Associativity</th><td>99.98</td><td>99.94</td></tr>
+            <tr><th scope="row">Inverse</th><td>100.00</td><td class="weak">85.22</td></tr>
+            <tr><th scope="row">Chains of ten</th><td>99.80</td><td>100.00</td></tr>
+            <tr><th scope="row">Distributivity</th><td colspan="2">99.92</td></tr>
+          </tbody>
+        </table>
+      </figure>
+    </div>
+    <p class="after"><a class="btn solid" href="https://arxiv.org/abs/2601.12095">Read the paper</a><a class="btn" href="https://github.com/HRSadeghi/Neural-Isomorphic-Fields">Code and results</a><small>Results from arXiv:2601.12095 and its repository. The vector bars in the diagram are illustrative.</small></p>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <div class="head"><h2>Publications</h2><p>42 citations and an h-index of 3 on <a href="https://scholar.google.com/citations?user=fk3oguIAAAAJ">Google Scholar</a>, December 2026.</p></div>
+    <article class="pub first"><div class="art" data-art="field"></div><div>
+      <p class="venue">arXiv preprint, 2026</p>
+      <h3><a href="https://arxiv.org/abs/2601.12095">Neural Isomorphic Fields: A Transformer-based Algebraic Numerical Embedding</a></h3>
+      <p class="by"><b>Hamidreza Sadeghi</b>, Saeedeh Momtazi, Reza Safabakhsh</p>
+      <p class="tools"><a href="https://arxiv.org/pdf/2601.12095">PDF</a><a href="https://github.com/HRSadeghi/Neural-Isomorphic-Fields">Code</a><button type="button" data-bib="nif">Copy BibTeX</button></p>
+    </div></article>
+    <article class="pub"><div class="art" data-art="eeg"></div><div>
+      <p class="venue">Scientific Reports 14, 6818, 2024</p>
+      <h3><a href="https://doi.org/10.1038/s41598-024-57426-y">Language prediction in monolingual and bilingual speakers: an EEG study</a></h3>
+      <p class="by">Mohammad Momenian, Mahsa Vaghefi, <b>Hamidreza Sadeghi</b>, Saeedeh Momtazi, Lars Meyer</p>
+      <p>Compares word surprisal with the brain responses of 40 listeners, and finds evidence of a processing delay in bilingual speakers.</p>
+      <p class="tools"><a href="https://doi.org/10.1038/s41598-024-57426-y">Article</a><a href="https://github.com/HRSadeghi/GPT-Surprisal-Analysis">Related code</a><button type="button" data-bib="eeg">Copy BibTeX</button></p>
+    </div></article>
+    <article class="pub"><div class="art" data-art="cluster"></div><div>
+      <p class="venue">arXiv preprint, 2021</p>
+      <h3><a href="https://arxiv.org/abs/2110.11769">Clustering of Bank Customers using LSTM-based encoder-decoder and Dynamic Time Warping</a></h3>
+      <p class="by">Ehsan Barkhordar, Mohammad Hassan Shirali-Shahreza, <b>Hamid Reza Sadeghi</b></p>
+      <p>Combines learned sequence features, time-warping distances and demographics to separate customer groups.</p>
+      <p class="tools"><a href="https://arxiv.org/pdf/2110.11769">PDF</a><button type="button" data-bib="bank">Copy BibTeX</button></p>
+    </div></article>
+    <article class="pub"><div class="art" data-art="attn"></div><div>
+      <p class="venue">ICAAI, ACM, pp. 41–46, 2020</p>
+      <h3><a href="https://doi.org/10.1145/3441417.3441421">A Method for Improving Unsupervised Intent Detection using Bi-LSTM CNN Cross Attention Mechanism</a></h3>
+      <p class="by"><b>Hamid Reza Sadeghi</b>, Saeed Shiry Ghidary, Benhur Bakhtiari Bastaki</p>
+      <p>An autoencoder with cross attention finds user intents without labels: 86.5% accuracy on ATIS, 49.9% on SNIPS.</p>
+      <p class="tools"><a href="https://doi.org/10.1145/3441417.3441421">Article</a><button type="button" data-bib="intent">Copy BibTeX</button></p>
+    </div></article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="time">
+      <div class="years" aria-hidden="true"><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+      <div class="job phd" style="--s:1;--n:7"><span>2020 to now</span><h3>PhD candidate, computer engineering</h3><p>Amirkabir University of Technology (Tehran Polytechnic)</p></div>
+      <div class="job" style="--s:3;--n:3"><span>2022 to 2024</span><h3>Machine learning engineer</h3><p>Soroush Plus messenger</p></div>
+      <div class="job now" style="--s:6;--n:2"><span>2025 to now</span><h3>Machine learning engineer</h3><p>System Group, Tehran</p></div>
+    </div>
+    <dl class="skills">
+      <div><dt>Models</dt><dd>Transformers, autoencoders, attention, recurrent and convolutional networks, clustering of learned features</dd></div>
+      <div><dt>Language and audio</dt><dd>Persian text, intent detection, sequence labelling, language-model surprisal, speaker diarization, source separation</dd></div>
+      <div><dt>Tools</dt><dd>Python, PyTorch, Hugging Face Transformers, ONNX Runtime, NumPy, Gradio, Git</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="software">
+  <div class="wrap">
+    <h2>Software</h2>
+    <a class="poem" href="https://github.com/HRSadeghi/NeuralPersianPoet">
+      <div class="verse" lang="fa" dir="rtl"><span>به نام خداوند جان و خرد</span><span>کز این برتر اندیشه بر نگذرد</span></div>
+      <div class="t"><h3>Neural Persian Poet</h3><p>Give it one hemistich and it composes the next. A sequence-to-sequence model trained on the Ganjoor corpus. The couplet shown is Ferdowsi’s.</p></div>
+    </a>
+    <div class="kit">
+      <a href="https://github.com/HRSadeghi/demucs-onnx"><div class="pic dk" data-art="stems"></div><h3>demucs-onnx</h3><p>Splits a song into its parts without PyTorch, from Python, C++, Rust, Java, C# or JavaScript. A collaborative fork of Meta’s Demucs.</p></a>
+      <a href="https://github.com/HRSadeghi/Joint_Comma_and_Kasreh_Recognizer"><div class="pic ez" lang="fa"><div>کتابِ من</div></div><h3>Kasreh Ezafeh recognizer</h3><p>Restores the linking vowel that Persian writing leaves out, and adds missing commas. Built on BERT.</p></a>
+    </div>
+    <dl class="more">
+      <div><dt><a href="https://github.com/HRSadeghi/LargeNumbers">LargeNumbers</a></dt><dd>The four basic operations on very long decimal numbers. <code>pip install LargeNumbers</code></dd></div>
+      <div><dt><a href="https://github.com/HRSadeghi/AI_Internship">Applied AI internship</a></dt><dd>Open course material with practical parts on machine vision and language processing.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="end dark" id="contact">
+  <canvas id="form2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="sr">Contact</h2>
+    <p class="mail"><a href="mailto:sadeghihamid@aut.ac.ir">sadeghihamid@aut.ac.ir</a><button type="button" data-copy="sadeghihamid@aut.ac.ir">Copy</button></p>
+    <p class="mail"><a href="mailto:sadeghi.hamidreza1400@gmail.com">sadeghi.hamidreza1400@gmail.com</a><button type="button" data-copy="sadeghi.hamidreza1400@gmail.com">Copy</button></p>
+    <p class="foot"><a href="https://scholar.google.com/citations?user=fk3oguIAAAAJ">Google Scholar</a><a href="https://github.com/HRSadeghi">GitHub</a><a href="https://www.linkedin.com/in/hamidrezasadeghi">LinkedIn</a><a href="https://orcid.org/0000-0003-4646-257X">ORCID</a><a href="cv.html">CV</a></p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

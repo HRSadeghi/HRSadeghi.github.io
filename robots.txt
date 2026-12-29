@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hrsadeghi.github.io/sitemap.xml
